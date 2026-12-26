@@ -4,6 +4,7 @@
 > **非官方，不是本人，也不代表其最新观点或商业合作。** 中文为主；English abstract below.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](LICENSE)
+[![Download v1.1.0](https://img.shields.io/badge/Download-v1.1.0-dc3f32.svg)](https://github.com/YMB923/yuanzhong-xiaoxu-skill/releases/latest)
 [![Works indexed](https://img.shields.io/badge/public%20works-1%2C080-12263a.svg)](#证据底稿)
 [![Evidence-first](https://img.shields.io/badge/quotes-audited%20against%20source-c68a1e.svg)](#-证据与诚实边界)
 
@@ -56,6 +57,12 @@ yuanzhong-xiaoxu-skill/
 ## 安装
 
 本仓库采用通用 `SKILL.md` 目录结构；安装位置取决于你用的 Agent。
+
+### 方式一：直接下载 ZIP（不需要 Git）
+
+前往 [Releases · v1.1.0](https://github.com/YMB923/yuanzhong-xiaoxu-skill/releases/latest) 下载 `yuanzhong-xiaoxu-skill-v1.1.0.zip`，解压后把整个 `yuanzhong-xiaoxu-skill` 文件夹放入你的 skills 目录，确认 `SKILL.md` 位于该文件夹顶层即可。也可以在仓库页面点击 **Code → Download ZIP** 下载同一版本的源码快照。
+
+### 方式二：用 Git 克隆
 
 ```bash
 git clone https://github.com/YMB923/yuanzhong-xiaoxu-skill.git
